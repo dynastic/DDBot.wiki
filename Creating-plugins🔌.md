@@ -58,4 +58,5 @@ module.exports = new Command("mymodulecommand", "This is my module command lmao!
 You may have to adjust how the command constant is required. We will be converting any libraries/utilities into a DDUtil npm module so that it is easier to create modules.
 
 A breakdown of the commands api is available [here](#)
+
 A breakdown of the modules api is available [here](#)
