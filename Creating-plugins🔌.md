@@ -1,4 +1,4 @@
-Creating a plugin (or module, as they will be referred to for the rest of the wiki entry) is very, very simple. Almost stupid. It consists of two to three steps, and then you're all set to get going!
+Creating a plugin (or module, as they will be referred to for the rest of the wiki entry) is very, very simple. Almost stupid. It consists of two to three steps, and then you're all set!
 
 Modules are designed as a replacement for hooking into DDBot and changing functionality for other commands or hooks. They have an event and command system so you do not have to modify the actual client for typical scenarios.
 
